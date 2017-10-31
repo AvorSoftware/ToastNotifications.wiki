@@ -11,7 +11,11 @@ But how can you use to start notifications?
 
 That's easier done than said, just instantiate the object of class **Notifications**
 
-`Notifications notifications = new Notifications();
-notifications.Show("Test Notification", "This is a notification test for GitHub Friends\nSays \"Hello Friends!\"");`
+`Notifications notifications = new Notifications();`
+
+
+And then you could show the notification popup
+
+`notifications.Show("Test Notification", "This is a notification test for GitHub Friends\nSays \"Hello Friends!\"", this.Icon.ToBitmap());`
 
 ![Simple Notification](http://i65.tinypic.com/28tuvjc.png)
